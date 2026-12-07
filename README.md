@@ -1,5 +1,9 @@
 # Claude Code Notify
 
+<a href="https://abubakrelmallah.com/projects/#app-claude-notify">
+  <img src="Logo.png" alt="Claude Code Notify logo" width="120"/>
+</a>
+
 **A [Claude Code](https://docs.anthropic.com/en/docs/claude-code) hook that tells you when Claude is *actually* done.** A banner on your Mac, and optionally a push on your phone, the moment the work is finished, without crying wolf every time Claude hands a build to the background and waits for it.
 
 [![tests](https://github.com/TheAbubakrAbu/Claude-Code-Notify/actions/workflows/tests.yml/badge.svg)](https://github.com/TheAbubakrAbu/Claude-Code-Notify/actions/workflows/tests.yml)
