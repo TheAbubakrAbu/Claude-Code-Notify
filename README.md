@@ -6,9 +6,9 @@
 
 **A [Claude Code](https://docs.anthropic.com/en/docs/claude-code) hook that tells you when Claude is *actually* done.** A banner on your Mac, and optionally a push on your phone, the moment the work is finished, without crying wolf every time Claude hands a build to the background and waits for it.
 
-[![tests](https://github.com/TheAbubakrAbu/Claude-Code-Notify/actions/workflows/tests.yml/badge.svg)](https://github.com/TheAbubakrAbu/Claude-Code-Notify/actions/workflows/tests.yml)
+[![tests](https://github.com/TheAbubakrAbu/Claude-Code-Notify/actions/workflows/tests.yml/badge.svg)](https://github.com/TheAbubakrAbu/Claude-Code-Notify/actions/workflows/tests.yml) [![Latest release](https://img.shields.io/github/v/release/TheAbubakrAbu/Claude-Code-Notify?color=0D96F6)](https://github.com/TheAbubakrAbu/Claude-Code-Notify/releases/latest) [![Claude Code hook](https://img.shields.io/badge/Claude%20Code-hook-D97757?logo=claude&logoColor=white)](https://docs.anthropic.com/en/docs/claude-code) ![Python 3.8+ with no dependencies](https://img.shields.io/badge/Python%203.8%2B-no%20dependencies-3776AB?logo=python&logoColor=white) ![macOS and Linux](https://img.shields.io/badge/macOS%20%C2%B7%20Linux-333333) [![License: MIT](https://img.shields.io/github/license/TheAbubakrAbu/Claude-Code-Notify?color=97CA00)](LICENSE)
 
-Created by **Abubakr Elmallah** on **October 22, 2026**.
+Created by **Abubakr Elmallah** on **September 23, 2026**.
 
 ## At a glance
 
